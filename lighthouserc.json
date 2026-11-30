@@ -9,7 +9,9 @@
         "http://localhost/projects/index.html"
       ],
       "numberOfRuns": 1,
-      "chromeFlags": ["--no-sandbox"]
+      "settings": {
+        "chromeFlags": ["--no-sandbox"]
+      }
     },
     "assert": {
       "assertions": {
