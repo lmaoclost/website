@@ -8,7 +8,10 @@
         "http://localhost/design/index.html",
         "http://localhost/projects/index.html"
       ],
-      "numberOfRuns": 1
+      "numberOfRuns": 1,
+      "chromeFlags": [
+        "--no-sandbox"
+      ]
     },
     "assert": {
       "assertions": {
