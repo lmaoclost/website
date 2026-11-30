@@ -39,6 +39,8 @@
     "esbuild": true
   },
   "devDependencies": {
+    "@lhci/cli": "^0.16.1",
+    "playwright": "^1.65.1",
     "prettier": "3.10.1",
     "prettier-plugin-astro": "1.1.2",
     "vitest": "^5.1.2",
