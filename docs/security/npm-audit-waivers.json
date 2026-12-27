@@ -3,6 +3,42 @@
     "GHSA-VFJ7-8CJW-P6XM": {
       "reason": "braces ReDoS via fast-glob: only reachable through shadcn CLI (dev-time tool, never shipped to the static site). Fix requires shadcn@1.0.0 downgrade (breaking).",
       "expires": "2027-01-31"
+    },
+    "GHSA-4X64-245J-54H4": {
+      "reason": "css-select <7 (via svgo 4.1 transitivo do astro 7.5): fix exige svgo major que o astro ainda nao puxa; build validado com css-select 7 no main via override \u2014 waivers ate o astro atualizar o svgo.",
+      "expires": "2027-03-31"
+    },
+    "GHSA-2XP8-P559-R942": {
+      "reason": "css-select <7 (via svgo 4.1 transitivo do astro 7.5): fix exige svgo major que o astro ainda nao puxa; build validado com css-select 7 no main via override \u2014 waivers ate o astro atualizar o svgo.",
+      "expires": "2027-03-31"
+    },
+    "GHSA-9J36-46C5-8QFF": {
+      "reason": "css-select <7 (via svgo 4.1 transitivo do astro 7.5): fix exige svgo major que o astro ainda nao puxa; build validado com css-select 7 no main via override \u2014 waivers ate o astro atualizar o svgo.",
+      "expires": "2027-03-31"
+    },
+    "GHSA-42H4-GPJH-8XHF": {
+      "reason": "css-select <7 (via svgo 4.1 transitivo do astro 7.5): fix exige svgo major que o astro ainda nao puxa; build validado com css-select 7 no main via override \u2014 waivers ate o astro atualizar o svgo.",
+      "expires": "2027-03-31"
+    },
+    "GHSA-QX47-VPJG-465W": {
+      "reason": "css-select <7 (via svgo 4.1 transitivo do astro 7.5): fix exige svgo major que o astro ainda nao puxa; build validado com css-select 7 no main via override \u2014 waivers ate o astro atualizar o svgo.",
+      "expires": "2027-03-31"
+    },
+    "GHSA-F3VC-4W2G-4762": {
+      "reason": "css-select <7 (via svgo 4.1 transitivo do astro 7.5): fix exige svgo major que o astro ainda nao puxa; build validado com css-select 7 no main via override \u2014 waivers ate o astro atualizar o svgo.",
+      "expires": "2027-03-31"
+    },
+    "GHSA-5PWF-QWQ7-CWXJ": {
+      "reason": "css-select <7 (via svgo 4.1 transitivo do astro 7.5): fix exige svgo major que o astro ainda nao puxa; build validado com css-select 7 no main via override \u2014 waivers ate o astro atualizar o svgo.",
+      "expires": "2027-03-31"
+    },
+    "GHSA-PVQX-4GHW-X6GP": {
+      "reason": "css-select <7 (via svgo 4.1 transitivo do astro 7.5): fix exige svgo major que o astro ainda nao puxa; build validado com css-select 7 no main via override \u2014 waivers ate o astro atualizar o svgo.",
+      "expires": "2027-03-31"
+    },
+    "GHSA-67QX-9G9R-35QR": {
+      "reason": "css-select <7 (via svgo 4.1 transitivo do astro 7.5): fix exige svgo major que o astro ainda nao puxa; build validado com css-select 7 no main via override \u2014 waivers ate o astro atualizar o svgo.",
+      "expires": "2027-03-31"
     }
   }
 }
